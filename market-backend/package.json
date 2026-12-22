@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node init && ts-node src/Execution.ts",
+    "start": "ts-node src/Execution.ts",
     "seed": "ts-node prisma/seed.ts"
   },
   "license": "MIT",
