@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "aptos:create-market": "npx node scripts/create_market.mjs",
     "aptos:buy-token": "npx node scripts/buy_token.mjs",
     "aptos:list-token": "npx node scripts/list_token.mjs"
@@ -15,7 +15,7 @@
     "@martiandao/aptos-web3-bip44.js": "^1.2.10",
     "@supabase/supabase-js": "^1.35.6",
     "@types/mime": "^3.0.1",
-    "axios": "^0.27.2",
+    "axios": "^0.36.0",
     "daisyui": "^2.24.0",
     "dotenv": "^16.0.1",
     "mime": "^3.0.0",
